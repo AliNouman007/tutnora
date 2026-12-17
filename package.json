@@ -24,21 +24,21 @@
     "db:migrate:local": "wrangler d1 migrations apply tutnora --local"
   },
   "devDependencies": {
-    "@cloudflare/vitest-plugin": "1.6.0",
+    "@cloudflare/vitest-plugin": "1.11.3",
     "@eslint/js": "10.0.1",
-    "@modelcontextprotocol/client": "2.4.0",
+    "@modelcontextprotocol/client": "2.5.0",
     "@vitest/coverage-istanbul": "4.1.12",
-    "eslint": "10.14.0",
-    "eslint-config-prettier": "10.1.8",
-    "prettier": "3.9.10",
+    "eslint": "10.17.0",
+    "eslint-config-prettier": "10.2.0",
+    "prettier": "3.10.3",
     "typescript": "6.0.3",
-    "typescript-eslint": "8.72.1",
+    "typescript-eslint": "8.75.0",
     "vitest": "4.1.12",
-    "wrangler": "4.157.0"
+    "wrangler": "4.173.1"
   },
   "dependencies": {
-    "@cloudflare/workers-oauth-provider": "1.2.4",
-    "@modelcontextprotocol/server": "2.4.0",
+    "@cloudflare/workers-oauth-provider": "1.4.2",
+    "@modelcontextprotocol/server": "2.5.0",
     "zod": "4.6.7"
   }
 }
